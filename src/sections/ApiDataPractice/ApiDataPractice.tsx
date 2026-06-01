@@ -39,11 +39,6 @@ function ApiDataPractice() {
 
     return (
         <section className="api-data-practice">
-            <div className="api-data-practice__header">
-                <h1>API Data Practice</h1>
-                <p>This section is for practicing fetching and displaying data from APIs.</p>
-            </div>
-
             <button
                 type="button"
                 className="api-data-practice__button"
