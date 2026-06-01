@@ -42,3 +42,40 @@ button {
   border: 1px solid #333333;
   border-radius: 6px;
 }
+
+.app-navigation {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.nav-link {
+  color: #646cff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.nav-link--active {
+  color: #ffffff;
+  background-color: #646cff;
+  border-radius: 0.5rem;
+  padding: 0.4rem 0.75rem;
+}
+
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #333;
+}
+
+.app-main {
+  padding: 2rem;
+}
